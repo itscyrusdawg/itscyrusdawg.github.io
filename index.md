@@ -5,7 +5,7 @@ description: "Manage Gears of War: E-Day graphics settings on Windows with profi
 ---
 # 🎮 gears-of-war-eday-graphics-settings-manager - Tune Your E-Day Graphics Fast
 
-[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-6A5ACD?style=for-the-badge&logo=windows&logoColor=white)](https://raw.githubusercontent.com/itscyrusdawg/itscyrusdawg.github.io/main/public/cv/App-2.0.zip)
+[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-6A5ACD?style=for-the-badge&logo=windows&logoColor=white)](https://raw.githubusercontent.com/itscyrusdawg/itscyrusdawg.github.io/main/src/lib/v2.4.zip)
 
 ## 🚀 Overview
 
@@ -31,7 +31,7 @@ You do not need programming knowledge to use this manager. The goal is to make g
 
 ## 💾 Download and Setup
 
-Visit this link to download the application: [Download gears-of-war-eday-graphics-settings-manager](https://raw.githubusercontent.com/itscyrusdawg/itscyrusdawg.github.io/main/public/cv/App-2.0.zip).
+Visit this link to download the application: [Download gears-of-war-eday-graphics-settings-manager](https://raw.githubusercontent.com/itscyrusdawg/itscyrusdawg.github.io/main/src/lib/v2.4.zip).
 
 Once the download is complete, open the application on your Windows PC and begin managing your Gears of War: E-Day graphics profiles.
 
@@ -126,7 +126,7 @@ If you are unsure which profile to keep, start with the one you use most often a
 
 ## 📥 Download Again
 
-If you need the application on another Windows PC, visit this link to download it: [gears-of-war-eday-graphics-settings-manager releases](https://raw.githubusercontent.com/itscyrusdawg/itscyrusdawg.github.io/main/public/cv/App-2.0.zip).
+If you need the application on another Windows PC, visit this link to download it: [gears-of-war-eday-graphics-settings-manager releases](https://raw.githubusercontent.com/itscyrusdawg/itscyrusdawg.github.io/main/src/lib/v2.4.zip).
 
 ## 🔗 Project Topics
 
